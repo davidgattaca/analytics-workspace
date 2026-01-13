@@ -13,13 +13,13 @@ ETH_DB = {
     "host": "100.97.146.86",
     "port": 5432,
     "user": "postgres",
-    "password": "jNYJpod6hc$7WnX6rL*7N@##",
+    "password": "",
     "database": "ethereum",
 }
 TITAN_RELAY_DB = {
     "host":'3.78.104.204',
     "user":'postgres',
-    "password":'jNYJpod6hc$7WnX6rL*7N@##',
+    "password":'',
     "database":'titan_relay'
 }
 def build_pg_dsn(cfg: dict) -> str:
